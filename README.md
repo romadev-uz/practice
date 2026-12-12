@@ -29,3 +29,9 @@ git pull origin master
 - Operation & Conditions
 - Loops
 - ...
+
+##
+
+Git - turli hil o'zgarishlarni xisobga olish uchun mo'ljallangan DISTRIBUTED VERSION CONTROL
+
+GitHub - Remote Control vazidasini bajaradigan mustaqil platforma
