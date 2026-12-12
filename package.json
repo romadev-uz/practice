@@ -1,0 +1,25 @@
+{
+  "name": "practice",
+  "version": "1.0.0",
+  "description": "Learning GIT and Python Foundation",
+  "main": "run.py",
+  "scripts": {
+    "start": "python run.py",
+    "dev": "nodemon run.py",
+    "train": "nodemon train.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/romadev-uz/practice.git"
+  },
+  "author": "Rafael",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/romadev-uz/practice/issues"
+  },
+  "homepage": "https://github.com/romadev-uz/practice#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

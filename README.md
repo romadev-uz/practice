@@ -32,6 +32,15 @@ git pull origin master
 
 ##
 
+# Commands for run
+
+```
+npm run dev - this runs run.py with nodemon package
+npm run train - this runs train.js with nodemon package
+```
+
+##
+
 Git - turli hil o'zgarishlarni xisobga olish uchun mo'ljallangan DISTRIBUTED VERSION CONTROL
 
 GitHub - Remote Control vazidasini bajaradigan mustaqil platforma
