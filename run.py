@@ -12,3 +12,5 @@ print(result)
 '''
 
 print(dir(__builtins__))
+
+# __builtins__  > CONSTANTS
