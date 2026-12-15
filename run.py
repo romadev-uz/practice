@@ -11,6 +11,6 @@ print(result)
 (3) CONSTANTS > True False None
 '''
 
-print(dir(__builtins__))
+print(dir(__builtins__))  # tools here
 
 # __builtins__  > CONSTANTS
