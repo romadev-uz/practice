@@ -33,6 +33,7 @@ print("result2:", result2)
 ###
 
 print("===== Keyword & default arguments =====")
+
 # DEFINE
 
 
@@ -46,3 +47,21 @@ print("result3:", result3)
 
 result4 = give_greet("John")
 print("result4:", result4)
+
+###
+###
+###
+
+print("===== Scope =====")
+
+# DEFINE
+b = 100  # 3
+
+
+def calculate(a):  # 2
+    c = a + b  # 1
+    print(f"the c value: {c}")
+
+
+# CALL
+calculate(5)
