@@ -1,6 +1,30 @@
 // MIT TASKS
 console.log("MIT topshiriqlar bo'limiga Xush Kelibsiz!\n");
 
+// Task K
+
+/*
+Shunday function yozing, u string qabul qilsin
+ va string ichidagi unli harflar sonini qaytarsin.
+
+ MASALAN: countVowels("string") return 1;
+*/
+
+function countVowels(str) {
+  const vowels = ["a", "e", "i", "o", "u"];
+  let count = 0;
+  for (let i = 0; i < str.length; i++) {
+    vowels.includes(str[i].toLowerCase()) ? count++ : undefined;
+  }
+  return count;
+}
+
+console.log(countVowels("string"));
+
+//
+//
+//
+
 // Task F
 
 /*
@@ -12,20 +36,20 @@ MASALAN: findDoublers("hello"); natija true qaytadi.
 Sababi ikki marotaba takrorlangan 'll' harfi mavjud!
 */
 
-function findDoublers(str) {
-  for (let i = 0; i < str.length; i++) {
-    if (str.includes(str[i], i + 1)) {
-      return true;
-    }
-  }
-  return false;
-}
+// function findDoublers(str) {
+//   for (let i = 0; i < str.length; i++) {
+//     if (str.includes(str[i], i + 1)) {
+//       return true;
+//     }
+//   }
+//   return false;
+// }
 
-console.log(findDoublers("hello"));
-console.log(findDoublers("olma"));
-console.log(findDoublers("helo"));
-console.log(findDoublers("bruce"));
-console.log(findDoublers("983577"));
+// console.log(findDoublers("hello"));
+// console.log(findDoublers("olma"));
+// console.log(findDoublers("helo"));
+// console.log(findDoublers("bruce"));
+// console.log(findDoublers("983577"));
 
 //
 //
